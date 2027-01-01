@@ -1,0 +1,10 @@
+name: ara6158
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6158 · Guide · Festivals & Celebrations — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6158:
+    main: src/main.cr
